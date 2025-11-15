@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family:BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background-color: white;
+}
+
+.resume {
+  width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.site-header {
+  position: relative;
+  background-color: #33363b;
+  color: #ffffff;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  padding-left: 240px;
+}
+
+.site-header img{
+  position: relative;
+  left: -175px;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  object-position: 50% 30%;
+  border-radius: 50%;
+  margin-top: 30px;
+}
+
+.name {
+  font-size: 50px;
+  font-weight: 500;
+  text-align: left;
+  margin-left: -90px;
+  font-family: "Noto Serif TC", "Source Han Serif TC", serif;
+}
+
+.englishname{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 35px;
+  margin-top: 57px;
+  margin-left: 25px;
+}
+
+.content {
+  display: flex;
+}
+
+.slogan {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #444444;
+}
+.sidebar {
+  width: 30%;
+  background-color: #efefef;
+  padding: 80px 30px;
+}
+
+.side-block {
+  margin-bottom: 70px;
+  border-top: 1px solid #bfbfbf;
+  padding-top: 40px;
+}
+
+.side-block:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.side-block h2 {
+  font-size: 15px;
+  letter-spacing: 2px;
+  margin: 0 6 6px;
+}
+
+.sub-title {
+  font-size: 12px;
+  color: #777777;
+  margin: 0 0 8px;
+}
+
+.sidebar p {
+  font-size: 11px;
+  line-height: 1.5;
+  margin: 0 0 4px;
+}
+
+.skills-list,.language-list,.interest-list{
+  font-weight: 600;
+  list-style: disc;
+  padding-left: 15px;
+  margin: 10px 5 0;
+}
+
+.skills-list li,
+.language-list li,
+.interest-list li {
+  font-size: 15px;
+  margin-bottom: 5%;
+}
+
+.contact-box a {
+  color: rgb(41, 41, 185);
+  text-decoration: none;
+}
+
+.main {
+  width: 68%;
+  padding: 40px 40px 40px 35px;
+}
+
+.contact-box {
+  padding: 10px 50px;
+  width: 500px;
+  font-size: 12px;
+  margin-bottom: 40px;
+}
+
+.contact-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-box li {
+  margin-bottom: 4px;
+}
+
+.main h2 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin: 0 0 6px;
+}
+
+.experience-section,
+.certificate-section {
+  margin-bottom: 20px;
+}
+
+.experience-section {
+  border-top: 1px solid #d0d0d0;
+  padding-top: 50px;
+}
+
+.experience-list {
+  margin-top: 20px;
+  margin-left: 18px;
+  border-left: 2px solid #d0d0d0;
+}
+
+.experience-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding-left: 20px;
+  margin-bottom: 55px;
+}
+
+.exp-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-left: 15px;
+  flex-shrink: 0;
+
+  transition: transform 0.3s ease;
+  transform-origin: center center;
+}
+
+.exp-img:hover {
+  transform: scale(2);  /* 鼠標移到圖片上時，圖片會放大 */
+}
+
+.experience-item::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 3px;
+  width: 10px;
+  height: 10px;
+  background-color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 50%;
+}
+
+.experience-body {
+  font-size: 13px;
+  line-height: 2;
+}
+
+.experience-body h3 {
+  font-size: 15px;
+  margin: 0 0 2px;
+}
+
+.label {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 2px 15px 4px;
+}
+
+.experience-date {
+  margin-left: auto;
+  font-size: 11px;
+}
+
+.certificate-section {
+  border-top: 1px solid #d0d0d0;
+  padding-top: 14px;
+}
+
+.certificate-item {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.certificate-item a {
+  display: inline-block; 
+  font-family: 'Times New Roman', Times, serif;
+  font-weight: bold;
+  font-size: 15px;
+  color: #333333;
+  text-decoration: none;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.certificate-item a:hover {
+  transform: scale(1.05);
+  color: #b36b00;
+  text-decoration: underline; /*滑動到兩張證照名稱即可點閱到介紹證照的連結*/
+}
+
+.site-footer {
+  border-top: 1px solid #d0d0d0;
+  font-size: 10px;
+  text-align: center;
+  padding: 10px 0 16px;
+  color: #777777;
+  background-color: #ffffff;
+}
